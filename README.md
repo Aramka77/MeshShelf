@@ -1,51 +1,103 @@
-<p align="center"><a href="README.en.md"><strong>English — Overview &amp; downloads</strong></a> · Русский</p>
+<p align="center"><strong>Русский</strong> &nbsp; / &nbsp; <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <img src="docs/brand/MeshShelf-CloudTips.png" width="480" alt="MeshShelf — бесплатная библиотека 3D-моделей">
+  <img src="docs/brand/MeshShelf-logo.png" width="116" alt="MeshShelf">
 </p>
-
+<h1 align="center">MeshShelf</h1>
 <p align="center">
-  <strong>Windows 10 и 11 · x64 &nbsp; | &nbsp; STL · OBJ · 3MF &nbsp; | &nbsp; Русский и English</strong>
+  <strong>Ваша библиотека 3D-моделей для печати</strong><br>
+  Найдите деталь на любом диске, рассмотрите её в 3D и откройте в слайсере.
 </p>
-
 <p align="center">
-  <a href="https://pay.cloudtips.ru/p/5fb9ff55"><strong>♥ Поддержать через CloudTips</strong></a> &nbsp; · &nbsp;
-  <a href="https://t.me/send?start=IVAqCpG0FqdB"><strong>💎 CryptoBot · USDT</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Aramka77/MeshShelf/issues/new?template=bug.yml">Сообщить об ошибке</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Aramka77/MeshShelf/issues/new?template=idea.yml">Предложить идею</a>
+  <kbd> STL </kbd> &nbsp; <kbd> OBJ </kbd> &nbsp; <kbd> 3MF </kbd> &nbsp; · &nbsp; Windows 10 / 11 x64 &nbsp; · &nbsp; Бесплатно и офлайн
 </p>
-
 <p align="center">
-  <a href="https://github.com/Aramka77/MeshShelf/releases/download/v2.3.4/MeshShelf-WinUI-2.3.4-Setup-win-x64.exe"><strong>Скачать MeshShelf 2.3.4 для Windows x64 (.exe)</strong></a>
-  &nbsp; · &nbsp; <a href="https://github.com/Aramka77/MeshShelf/releases/latest">Все варианты установки</a>
+  <a href="https://github.com/Aramka77/MeshShelf/releases/download/v2.3.4/MeshShelf-WinUI-2.3.4-Setup-win-x64.exe"><strong>⬇ Скачать MeshShelf 2.3.4 для Windows (.exe)</strong></a><br>
+  <a href="https://github.com/Aramka77/MeshShelf/releases/download/v2.3.4/MeshShelf-WinUI-2.3.4-InnoSetup-win-x64.exe">Компактный установщик</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Aramka77/MeshShelf/releases/latest">Описание релиза и SHA-256</a> &nbsp; · &nbsp; <a href="#support">♥ Поддержать проект</a>
 </p>
 
-# MeshShelf
+---
 
-MeshShelf собирает 3D-модели с разных дисков в один каталог. Найдите деталь по имени или тегу, поверните её в 3D и откройте в слайсере. Файлы остаются в исходных папках, а каталог работает без интернета и регистрации.
+## Одна коллекция на нескольких дисках
+
+Допустим, вы уже печатали крепление для катушки. Помните, как оно выглядит, но в «Загрузках» лежит `holder_v2.stl`, а на внешнем диске ещё три файла с похожими именами.
+
+В MeshShelf можно сравнить миниатюры, повернуть каждую модель и отметить удачную версию звёздочкой. Добавьте её в библиотеки «Мастерская» и «Проверено печатью». **На диске останется один файл**, доступный из обеих коллекций.
+
+| Задача | Как это сделать |
+| --- | --- |
+| Собрать модели в одном месте | Добавьте отдельные файлы, папку или несколько дисков. При импорте в библиотеку можно сохранить дерево папок или собрать модели в плоский список. |
+| Найти нужную версию | Отсортируйте модели по имени, размеру, дате изменения или добавления. Оставьте только избранное или доступные файлы. |
+| Подготовить очередь на печать | Выделите несколько моделей и назначьте теги сразу всей группе. Выберите «Все выбранные теги», чтобы найти детали с отметками `PETG` и `Напечатать` одновременно. |
+| Проверить повторные загрузки | «Найти дубликаты» показывает побайтово одинаковые файлы. Две похожие детали с разными размерами в такую группу не попадут. |
+| Поделиться списком моделей | Экспортируйте каталог в CSV для таблицы или JSON для обработки. В список входят пути к файлам, теги и библиотеки. |
 
 ## Установка
 
-Скачайте один установщик и выберите **Install** для обычной установки или **Portable** для распаковки в отдельную папку. Для просмотра в 3D нужен Microsoft Edge WebView2 Runtime.
+Выберите **один** установщик. Оба содержат MeshShelf 2.3.4 и предлагают два режима.
 
-В [релизе](https://github.com/Aramka77/MeshShelf/releases/latest) доступны основной **Setup** и компактный **Inno Setup**. Оба содержат одну и ту же версию MeshShelf. Установщики не подписаны цифровой подписью. Контрольные суммы SHA-256 приведены в описании релиза.
+| Режим | Когда выбрать | Где хранится каталог по умолчанию |
+| --- | --- | --- |
+| **Install** | Для постоянной работы на этом компьютере | `%LOCALAPPDATA%\MeshShelf` |
+| **Portable** | Для запуска из отдельной папки | Папка `Data` рядом с `MeshShelf.exe` |
 
-## От папки с моделями до печати
+Для просмотра в 3D нужен **Microsoft Edge WebView2 Runtime**. Установщики без цифровой подписи, поэтому Windows может показать предупреждение. [Сверить SHA-256 с релизом](https://github.com/Aramka77/MeshShelf/releases/tag/v2.3.4).
 
-1. **Добавьте модели.** Выберите «Добавить папку» или просканируйте несколько дисков. Для папки с новыми загрузками можно включить автоматическое обновление.
-2. **Соберите коллекцию.** Добавьте одну модель в несколько виртуальных библиотек без копирования файла. Например, держатель можно сохранить и в «Мастерской», и в «Напечатать позже».
-3. **Выберите деталь.** Сравните миниатюры, проверьте дубликаты и рассмотрите нужную модель в 3D перед отправкой в слайсер.
+## От первой папки до слайсера
 
-Список моделей можно экспортировать в CSV или JSON. Чтобы сменить язык интерфейса, откройте **Settings → Language → Russian**.
+1. **Выберите язык.** Чтобы включить русский интерфейс, откройте **Settings → Language → Russian**.
+2. **Добавьте папку с моделями.** Нажмите **Добавить папку**. Если постоянно скачиваете модели в одну папку, укажите её полный путь в настройках в разделе **Отслеживаемые папки**. Новые файлы появятся в каталоге автоматически.
+3. **Осмотрите деталь.** Откройте 3D-просмотр и проверьте, с какой стороны находятся отверстия и как расположены крепления.
+4. **Откройте модель в слайсере.** В настройках укажите путь к `.exe` вашего слайсера. Если используете несколько программ, оставьте поле пустым и выбирайте программу при каждом запуске.
 
-## Поддержка · Support MeshShelf
+> **Управление в 3D** &nbsp; · &nbsp; <kbd>ЛКМ</kbd> вращение &nbsp; · &nbsp; <kbd>ПКМ</kbd> перемещение &nbsp; · &nbsp; <kbd>Колесо</kbd> масштаб
 
-**[Поддержать через CloudTips](https://pay.cloudtips.ru/p/5fb9ff55)** · **[Отправить USDT через CryptoBot](https://t.me/send?start=IVAqCpG0FqdB)**
+## Частые вопросы
 
-Пожертвования помогают развивать MeshShelf и сохранять все функции бесплатными. Минимальная сумма в CryptoBot — **2 USDT**.
+<details>
+<summary><strong>Нужны ли регистрация и подключение к интернету?</strong></summary>
 
-**[Support MeshShelf with USDT](https://t.me/send?start=IVAqCpG0FqdB)** · Minimum donation via CryptoBot — **2 USDT**.
+Нет. Каталог, миниатюры и настройки хранятся на компьютере. MeshShelf не загружает модели в облако. Для работы со ссылками на GitHub и сервисы пожертвований нужен интернет.
 
-Your contribution helps us add new features and keep MeshShelf free for everyone.
+</details>
 
-[Задать вопрос](https://github.com/Aramka77/MeshShelf/issues/new) или [посмотреть открытые обсуждения](https://github.com/Aramka77/MeshShelf/issues). Перед отправкой скриншота скройте личные пути и имена файлов.
+<details>
+<summary><strong>Что произойдёт, если отключить внешний диск?</strong></summary>
+
+Записи останутся в каталоге. В фильтре доступности выберите «Диск отключён», чтобы найти модели с отключённых носителей. Для открытия исходного файла подключите диск снова.
+
+</details>
+
+<details>
+<summary><strong>Можно ли удалить виртуальную папку без потери моделей?</strong></summary>
+
+Да. При удалении виртуальной папки исчезают её связи с моделями, а исходные файлы остаются на диске. Полная очистка каталога также сбрасывает избранное и привязки моделей к библиотекам и тегам.
+
+</details>
+
+<details>
+<summary><strong>Можно ли перенести модели с помощью CSV или Portable?</strong></summary>
+
+Экспорт сохраняет сведения о моделях, а портативный режим хранит каталог рядом с приложением. В обоих случаях сами STL, OBJ и 3MF остаются на прежних местах. Для переноса на другой компьютер скопируйте их отдельно.
+
+</details>
+
+## Обратная связь
+
+[**Сообщить об ошибке**](https://github.com/Aramka77/MeshShelf/issues/new?template=bug.yml) · [Предложить идею](https://github.com/Aramka77/MeshShelf/issues/new?template=idea.yml) · [Задать вопрос](https://github.com/Aramka77/MeshShelf/issues/new) · [Все обращения](https://github.com/Aramka77/MeshShelf/issues)
+
+Если что-то пошло не так, укажите версию Windows, формат модели и шаги для повторения ошибки. На скриншотах скройте личные пути и имена файлов.
+
+---
+
+<a name="support"></a>
+<h3 align="center">♥ Поддержать MeshShelf</h3>
+<p align="center">
+  Все функции бесплатны. Если MeshShelf сэкономил вам время, вы можете поддержать разработку.
+</p>
+<p align="center">
+  <a href="https://pay.cloudtips.ru/p/5fb9ff55"><strong>Картой через CloudTips</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://t.me/send?start=IVAqCpG0FqdB"><strong>Через CryptoBot от 2 USDT</strong></a>
+</p>
