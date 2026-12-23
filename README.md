@@ -1,3 +1,5 @@
+<p align="center"><a href="README.en.md"><strong>English — Overview &amp; downloads</strong></a> · Русский</p>
+
 <p align="center">
   <img src="docs/brand/MeshShelf-CloudTips.png" width="480" alt="MeshShelf — бесплатная библиотека 3D-моделей">
 </p>

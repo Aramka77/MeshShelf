@@ -1,0 +1,16 @@
+name: Suggest a feature
+description: Tell us how MeshShelf could make working with your models easier.
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      placeholder: I want to find all the parts for one project across several drives.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would you like it to work?
+    validations:
+      required: true

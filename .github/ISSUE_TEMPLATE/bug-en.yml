@@ -1,0 +1,27 @@
+name: Report a bug
+description: Tell us what went wrong in MeshShelf.
+body:
+  - type: markdown
+    attributes:
+      value: Remove personal paths, usernames, and confidential models from text and screenshots.
+  - type: input
+    id: environment
+    attributes:
+      label: MeshShelf version, Windows version, and installation mode
+      placeholder: MeshShelf 2.3.4, Windows 11, Portable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: If a model is involved, include its file format and approximate size.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+      description: Include any error message you saw.
+    validations:
+      required: true
