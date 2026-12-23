@@ -1,0 +1,27 @@
+name: Сообщить об ошибке
+description: Что пошло не так в MeshShelf?
+body:
+  - type: markdown
+    attributes:
+      value: Уберите из текста и снимков экрана личные пути, имена пользователей и конфиденциальные модели.
+  - type: input
+    id: environment
+    attributes:
+      label: Версии MeshShelf и Windows, способ установки
+      placeholder: MeshShelf 2.3.4, Windows 11, Portable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести ошибку?
+      description: Если проблема связана с моделью, укажите её формат и примерный размер.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что вы ожидали увидеть и что произошло?
+      description: Если появилось сообщение об ошибке, добавьте его текст.
+    validations:
+      required: true
